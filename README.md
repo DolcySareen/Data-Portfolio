@@ -41,13 +41,12 @@ This repository showcases my skills, shares my projects and tracks my progress i
 
 | Area | Tools |
 |---|---|
-| Analytics & BI | Power BI (DAX, Power Query, data modelling, Power BI Service), Advanced Excel (PivotTables, VBA), dashboards, report validation, Power Automate; learning Tableau |
+| Analytics & BI | Power BI (DAX, Power Query, data modelling, Power BI Service), Advanced Excel (PivotTables, VBA), Tableau |
 | SQL & databases | PostgreSQL, SQL Server, Oracle, schema design, data warehousing |
 | Programming | Python (pandas, NumPy, Matplotlib, scikit-learn, PyTorch), Java, JavaScript, C |
-| Data engineering & cloud | ETL pipelines, Docker, CI/CD, Git, Azure, AWS, Databricks, REST/SOAP APIs; learning dbt, Airflow, BigQuery |
+| Data engineering & cloud | ETL pipelines, Docker, CI/CD, Git, Azure, AWS, Databricks, REST/SOAP APIs |
 | Machine learning | Regression, Random Forest, forecasting, OCR pipelines |
 
-_Tools marked "learning" are covered by the planned projects below._
 
 ## Portfolio Projects
 
