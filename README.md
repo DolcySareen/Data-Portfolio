@@ -203,10 +203,7 @@ Completed projects, before this portfolio build:
 
 ## Education
 
-**Okanagan College**, Kelowna, BC
-Bachelor of Computer Information Systems (Co-op), Sep 2022 – Jun 2026
-Dean's Honour List (consecutive semesters, 2022–2026) · GPA 3.9
-Coursework: Data Warehousing, Data Mining, AI & Machine Learning, SQL, Oracle, PostgreSQL, Power BI, Python, Algorithms
+Okanagan College, Kelowna, BC: Bachelor of Computer Information Systems (Co-op), Sep 2022 – Jun 2026
 
 ## Certificates
 
