@@ -10,27 +10,14 @@ I enjoy taking messy, real-world data and turning it into answers: clean SQL, cl
 
 This repository showcases my skills, shares my projects and tracks my progress in data analytics and data engineering.
 
-**Status key:** ✅ Complete · 🟡 In progress · ⚪ Planned
-
 ## Table of Contents
 
 - [About](#about)
 - [Skills](#skills)
-- [Portfolio Projects](#portfolio-projects)
-  - SQL
-    - [NYC Taxi Trips: SQL Analysis](#nyc-taxi-trips-sql-analysis)
-    - [Messy Open Data: Cleaning & Quality Checks](#messy-open-data-cleaning--quality-checks)
-  - Excel
-    - [Retail Sales Report with Power Query](#retail-sales-report-with-power-query)
-  - Tableau
-    - [Cost of Living in Canada](#cost-of-living-in-canada)
-  - Python
-    - [Data Analyst Job Market in Canada](#data-analyst-job-market-in-canada)
-    - [Retail Sales Forecast with Backtesting](#retail-sales-forecast-with-backtesting)
-  - Data Engineering
-    - [Okanagan Wildfire & Air-Quality Pipeline](#okanagan-wildfire--air-quality-pipeline)
-    - [Cloud Data Warehouse on BigQuery](#cloud-data-warehouse-on-bigquery)
-  - [Earlier Work](#earlier-work)
+- [Featured Projects](#featured-projects)
+- [Project Roadmap](#project-roadmap)
+  - [Data Analytics Projects](#data-analytics-projects)
+  - [Data Engineering Projects](#data-engineering-projects)
 - [Experience Highlights](#experience-highlights)
 - [Publications](#publications)
 - [Education](#education)
@@ -47,146 +34,172 @@ This repository showcases my skills, shares my projects and tracks my progress i
 | Data engineering & cloud | ETL pipelines, Docker, CI/CD, Git, Azure, AWS, Databricks, REST/SOAP APIs |
 | Machine learning | Regression, Random Forest, forecasting, OCR pipelines |
 
+## Featured Projects
 
-## Portfolio Projects
+Completed work.
 
-### NYC Taxi Trips: SQL Analysis
+### Financial Data Warehouse & ML Forecasting System
 
-**Status:** ⚪ Planned · **Code:** _coming soon_
+**Period:** Sep 2024 – Mar 2025 · **Code:** [GitHub](https://github.com/DolcySareen/Financial-Data-Warehouse-ML-Forecasting-System)
 
-**Goal:** Find out when and where taxi demand peaks, which zones earn the most, and what affects tipping.
+A data warehouse of 5+ years of stock market data, fed by automated Python and SQL ETL pipelines, with machine-learning forecasts served through a web dashboard. Packaged as a Dockerised PostgreSQL and Flask application with CI/CD on Azure Pipelines. The work was published as two IEEE SysCon 2025 papers.
 
-**Description:** Load several months of the public NYC TLC trip record data into PostgreSQL and answer business questions with SQL, including a before-and-after look at query speed with indexes.
+**Tools:** Python, SQL, PostgreSQL, Flask, Docker, Azure Pipelines, scikit-learn
 
-**Skills:** joins, CTEs, window functions, aggregation, views, indexing and query performance.
+---
 
-**Technology:** PostgreSQL, SQL.
+### Canadian Population Dashboard
 
+**Period:** Mar 2026 · **Code:** [GitHub](https://github.com/DolcySareen/canada-population-dashboard)
+
+An interactive Power BI report on Statistics Canada population projections (2000–2042) across 5 scenarios, comparing age group, geography and year. It uses a 4-table data model built in Power Query, 10 DAX measures (growth, net migration, migration contribution), custom tooltips, dynamic chart titles and slicers, and is published to Power BI Service.
+
+**Tools:** Power BI, DAX, Power Query, Statistics Canada open data
+
+---
+
+### Used Car Price Prediction & Feature Analysis
+
+**Period:** Feb 2025 · **Code:** [GitHub](https://github.com/DolcySareen/CarPriceRegression)
+
+Cleaned and analysed 85K+ used-car listings, engineered features, and trained a Random Forest model to predict price, then visualised the main price drivers.
+
+**Tools:** Python, pandas, scikit-learn, Jupyter
+
+## Project Roadmap
+
+Projects I'm building next. Each one starts from a business question and ends with a recommendation. Status key: ✅ Complete · 🟡 In progress · ⚪ Planned. Links appear as each project is published.
+
+### Data Analytics Projects
+
+| Project | Analysis type | Main tools | Status |
+|---|---|---|---|
+| [Customer Retention & Revenue Analysis: Olist E-commerce](#customer-retention--revenue-analysis-olist-e-commerce) | Cohorts, segmentation | SQL, Power BI | ⚪ Planned |
+| [Rental Affordability Analysis: Kelowna, Vancouver & BC](#rental-affordability-analysis-kelowna-vancouver--bc) | Trend and comparison | Power BI, SQL | ⚪ Planned |
+| [A/B Test Analysis: Mobile Game Retention](#ab-test-analysis-mobile-game-retention) | Experimentation | Python, statistics | ⚪ Planned |
+| [Data Quality Audit: City Open Data](#data-quality-audit-city-open-data) | Validation and cleaning | SQL, Python | ⚪ Planned |
+| [Service Performance Analysis: City 311 Requests](#service-performance-analysis-city-311-requests) | KPIs, dashboards | Power BI, SQL | ⚪ Planned |
+| [Short-Term Rental Market Analysis: Vancouver Airbnb](#short-term-rental-market-analysis-vancouver-airbnb) | Segmentation, pricing | SQL, Python | ⚪ Planned |
+| [Demand & Operations Analysis: Toronto Bike Share](#demand--operations-analysis-toronto-bike-share) | Time series, operations | Python, SQL | ⚪ Planned |
+| [Labour Market Analysis: Data Skills in Canada](#labour-market-analysis-data-skills-in-canada) | Text analysis | Python | ⚪ Planned |
+
+---
+
+#### Customer Retention & Revenue Analysis: Olist E-commerce
+
+**Business question:** Which customers drive revenue, how many come back, and does late delivery hurt reviews?
+**Data:** Olist Brazilian E-Commerce public dataset (Kaggle)
+**Approach:** Cohort retention, RFM customer segmentation, delivery delay versus review score
+**Deliverables:** SQL scripts, one-page recommendation memo, Power BI summary
+**Tools:** PostgreSQL, SQL (CTEs, window functions), Power BI
 **Results:** _To be added when complete._
 
 ---
 
-### Messy Open Data: Cleaning & Quality Checks
+#### Rental Affordability Analysis: Kelowna, Vancouver & BC
 
-**Status:** ⚪ Planned · **Code:** _coming soon_
-
-**Goal:** Turn a messy public dataset into a trustworthy one, and prove it with numbers.
-
-**Description:** Clean a real open-data file (for example business licences from the City of Vancouver or Kelowna open-data portal), document each cleaning rule, and add automated data-quality checks.
-
-**Skills:** data cleaning, validation rules, automated checks, documentation.
-
-**Technology:** SQL, Python (pandas).
-
-**Results:** _Before and after row counts and error rates, to be added when complete._
-
----
-
-### Retail Sales Report with Power Query
-
-**Status:** ⚪ Planned · **Code:** _coming soon_
-
-**Goal:** Show how retail sales in Canada are trending and what a business should watch.
-
-**Description:** Use Statistics Canada monthly retail trade data. Clean it with Power Query, summarise with PivotTables, add a small scenario model, and finish with a one-page written summary.
-
-**Skills:** Power Query, PivotTables, formulas, scenario modelling, business writing.
-
-**Technology:** Excel, Statistics Canada open data.
-
+**Business question:** Where is renting becoming unaffordable, and how fast is it changing?
+**Data:** CMHC rental market data; Statistics Canada income and CPI
+**Approach:** Rent-to-income comparison across BC cities, change over time
+**Deliverables:** Interactive Power BI report with a written summary
+**Tools:** Power BI, DAX, SQL
 **Results:** _To be added when complete._
 
 ---
 
-### Cost of Living in Canada
+#### A/B Test Analysis: Mobile Game Retention
 
-**Status:** ⚪ Planned · **Dashboard:** _Tableau Public link coming soon_
-
-**Goal:** Compare how prices, wages and rent have moved across provinces.
-
-**Description:** Combine CPI, wage and rent data from Statistics Canada into an interactive story dashboard published on Tableau Public.
-
-**Skills:** data preparation, dashboard design, storytelling with data.
-
-**Technology:** Tableau Public, Statistics Canada open data.
-
+**Business question:** Did the product change improve player retention, and is the difference real?
+**Data:** Public A/B test dataset (Cookie Cats, Kaggle)
+**Approach:** Hypothesis and sample-size check, significance tests, confidence intervals
+**Deliverables:** Notebook and a ship / don't-ship recommendation memo
+**Tools:** Python (pandas, SciPy, statsmodels)
 **Results:** _To be added when complete._
 
 ---
 
-### Data Analyst Job Market in Canada
+#### Data Quality Audit: City Open Data
 
-**Status:** ⚪ Planned · **Code:** _coming soon_
-
-**Goal:** Find which skills, tools and cities appear most in Canadian data analyst postings.
-
-**Description:** Collect postings from an official API or open dataset (respecting each source's terms of use) and analyse skill demand by city and seniority.
-
-**Skills:** API data collection, text analysis, data cleaning, visualisation.
-
-**Technology:** Python, pandas, matplotlib/seaborn.
-
+**Business question:** Can this dataset be trusted, and what had to be fixed?
+**Data:** Business licences from the City of Vancouver or Kelowna open-data portal
+**Approach:** Profile duplicates, missing values and inconsistent formats; document each cleaning rule; add automated checks
+**Deliverables:** Cleaned dataset and a data-quality report with before and after row counts and error rates
+**Tools:** SQL, Python (pandas)
 **Results:** _To be added when complete._
 
 ---
 
-### Retail Sales Forecast with Backtesting
+#### Service Performance Analysis: City 311 Requests
 
-**Status:** ⚪ Planned · **Code:** _coming soon_
-
-**Goal:** Forecast retail sales and show how much to trust the forecast.
-
-**Description:** Build and compare forecasting models with proper backtesting and prediction intervals, then present the result as a short business memo.
-
-**Skills:** time-series forecasting, model evaluation, communicating uncertainty.
-
-**Technology:** Python, statsmodels or Prophet.
-
+**Business question:** Where is city service slowest, and what predicts long response times?
+**Data:** Open-data 311 service requests from a Canadian city
+**Approach:** Response-time KPIs by category and area, with a data-quality review
+**Deliverables:** Power BI performance dashboard
+**Tools:** Power BI, SQL
 **Results:** _To be added when complete._
 
 ---
 
-### Okanagan Wildfire & Air-Quality Pipeline
+#### Short-Term Rental Market Analysis: Vancouver Airbnb
 
-**Status:** ⚪ Planned · **Code:** _coming soon_
+**Business question:** What drives listing price and occupancy, and how do host types differ?
+**Data:** Inside Airbnb public Vancouver listings, calendar and review files
+**Approach:** Cleaning, neighbourhood and host segmentation, price drivers
+**Deliverables:** Dashboard and a short findings write-up
+**Tools:** SQL, Python, Power BI
+**Results:** _To be added when complete._
 
-**Goal:** Build an automated daily pipeline showing how wildfires relate to air quality in the Okanagan.
+---
 
-**Description:** Ingest BC Wildfire open data and the Open-Meteo air-quality API into PostgreSQL, transform it into analysis-ready tables, test it, schedule it to run daily, and show the result in a small dashboard.
+#### Demand & Operations Analysis: Toronto Bike Share
 
+**Business question:** When and where is demand highest, and how should bikes be rebalanced?
+**Data:** Bike Share Toronto public ridership data
+**Approach:** Seasonality, peak hours, station-level imbalance
+**Deliverables:** Operations recommendation and dashboard
+**Tools:** Python, SQL, Power BI
+**Results:** _To be added when complete._
+
+---
+
+#### Labour Market Analysis: Data Skills in Canada
+
+**Business question:** Which skills, tools and cities appear most in Canadian data analyst and data engineer postings?
+**Data:** An official job-postings API or open dataset (used within each source's terms of use)
+**Approach:** Skill extraction and demand by city and seniority
+**Deliverables:** Short report and charts
+**Tools:** Python, pandas, matplotlib/seaborn
+**Results:** _To be added when complete._
+
+### Data Engineering Projects
+
+| Project | Focus | Main tools | Status |
+|---|---|---|---|
+| [Okanagan Wildfire & Air-Quality Data Pipeline](#okanagan-wildfire--air-quality-data-pipeline) | Orchestration, testing | Airflow, dbt, PostgreSQL, Docker | ⚪ Planned |
+| [Statistics Canada Lakehouse on Microsoft Fabric](#statistics-canada-lakehouse-on-microsoft-fabric) | Cloud lakehouse | Microsoft Fabric, Power BI | ⚪ Planned |
+
+---
+
+#### Okanagan Wildfire & Air-Quality Data Pipeline
+
+**Business question:** How do wildfires relate to air quality in the Okanagan, and can this be tracked automatically each day?
+**Data:** BC Wildfire open data; Open-Meteo air-quality API
+**Approach:** Ingest into PostgreSQL, transform into analysis-ready tables, add automated data tests, schedule a daily run
 **Architecture:** _Diagram to be added: sources → ingestion → PostgreSQL → dbt models → dashboard, orchestrated by Airflow._
-
-**Skills:** ETL/ELT, orchestration, data modelling, automated data tests, Docker.
-
-**Technology:** Python, PostgreSQL, dbt, Airflow, Docker Compose.
-
+**Deliverables:** Working pipeline, test suite, small dashboard, architecture diagram
+**Tools:** Python, PostgreSQL, dbt, Airflow, Docker Compose
 **Results:** _To be added when complete._
 
 ---
 
-### Cloud Data Warehouse on BigQuery
+#### Statistics Canada Lakehouse on Microsoft Fabric
 
-**Status:** ⚪ Planned · **Code:** _coming soon_
-
-**Goal:** Show how warehouse design choices change query cost and speed.
-
-**Description:** Load the taxi dataset into BigQuery, compare partitioned and clustered tables against plain ones, and document the trade-offs.
-
-**Skills:** cloud warehousing, partitioning and clustering, cost awareness.
-
-**Technology:** Google BigQuery (free tier), SQL.
-
-**Results:** _Query cost and speed comparison, to be added when complete._
-
----
-
-### Earlier Work
-
-Completed projects, before this portfolio build:
-
-- **[Financial Data Warehouse & ML Forecasting System](https://github.com/DolcySareen/Financial-Data-Warehouse-ML-Forecasting-System)** (Sep 2024 – Mar 2025): a warehouse of 5+ years of stock market data fed by automated Python and SQL ETL pipelines, with ML forecasts served through a web dashboard. Dockerised PostgreSQL and Flask app with CI/CD on Azure Pipelines. Published as two IEEE SysCon 2025 papers.
-- **[Canadian Population Dashboard](https://github.com/DolcySareen/canada-population-dashboard)** (Mar 2026): Power BI report on Statistics Canada projections (2000–2042, 5 scenarios), with a 4-table data model, 10 DAX measures, custom tooltips and dynamic titles, published to Power BI Service.
-- **[Used Car Price Prediction](https://github.com/DolcySareen/CarPriceRegression)** (Feb 2025): Random Forest on 85K+ used-car listings, with cleaning, feature engineering and price-driver analysis.
+**Business question:** How can raw public data be turned into a governed, refreshable Power BI report?
+**Data:** Statistics Canada open data
+**Approach:** Scheduled load into bronze, silver and gold (medallion) layers, with a Power BI semantic model on the gold layer
+**Deliverables:** Lakehouse, scheduled pipeline, Power BI report, design notes
+**Tools:** Microsoft Fabric (Lakehouse, Data Factory, notebooks), Power BI, DAX, SQL
+**Results:** _To be added when complete._
 
 ## Experience Highlights
 
