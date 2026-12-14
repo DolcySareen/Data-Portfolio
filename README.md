@@ -4,7 +4,7 @@
 
 Hi, I'm Dolcy! I'm a Computer Information Systems graduate from **Okanagan College** in Kelowna, BC (GPA 3.9, Dean's Honour List). I work with SQL, Power BI, Python and ETL pipelines, and I've processed and validated 5M+ records as a research assistant, supporting 4 peer-reviewed IEEE publications.
 
-I enjoy taking messy, real-world data and turning it into answers: clean SQL, clear dashboards, and pipelines that run on their own. I'm adding projects here and looking for **Data Analyst and Data Engineer** roles in ** Canada **.
+I enjoy taking messy, real-world data and turning it into answers: clean SQL, clear dashboards, and pipelines that run on their own. I'm adding projects here and looking for **Data Analyst and Data Engineer** roles in **Canada**.
 
 📄 My CV: [Dolcy-Sareen-CV.pdf](./Dolcy-Sareen-CV.pdf)
 
